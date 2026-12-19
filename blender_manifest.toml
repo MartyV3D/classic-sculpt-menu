@@ -1,0 +1,24 @@
+schema_version = "1.0.0"
+
+id = "classic_sculpt_menu"
+version = "1.4.6"
+name = "Classic Sculpt Menu"
+tagline = "Bring back the Blender 4 sculpt toolbar with one click"
+maintainer = "MartyV3D"
+type = "add-on"
+
+tags = ["Sculpt", "User Interface"]
+
+blender_version_min = "5.3.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+# Separate artwork credits and terms are in NOTICE.md.
+copyright = [
+  "2026 MartyV3D",
+]
+
+
+[permissions]
+files = "Save a sharing copy to the location you choose"
